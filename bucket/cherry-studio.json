@@ -1,12 +1,12 @@
 {
-    "version": "2.2.11",
+    "version": "2.2.12",
     "description": "A desktop client that supports for multiple LLM providers.",
     "homepage": "https://cherry-ai.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-setup.exe#/dl.7z",
-            "hash": "sha512:42c3ab3e3b732327927bfe67d6e999aa667ad383d5937bcb70ade852e1a958846efaa2a77e767b1e41d76b0b77c71022081032e2368819bf542f8882cf0939fe",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-setup.exe#/dl.7z",
+            "hash": "sha512:4ce55f8ef858ae242a1f9c13eee152eb2a19f16bdc135dfca166086957a037b8183263560f27cd2f1ebbb2908c3aa161f2f64b4362799cdeab46181dd0cfcea0",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Unintall*\" -Recurse"
